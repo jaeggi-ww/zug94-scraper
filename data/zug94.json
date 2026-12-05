@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:28:32.249Z",
+  "updatedAt": "2026-12-05T13:58:29.180Z",
   "tableUrl": "https://www.el-pl.ch/desktopdefault.aspx/tabid-1212/v-397/t-31551/ls-25795/sg-70238/a-trr/",
   "table": [
     {
@@ -76,6 +76,14 @@
     },
     {
       "rank": 10,
+      "team": "FC Thun Berner Oberland U-21",
+      "isZug94": false,
+      "played": 15,
+      "goalDifference": 0,
+      "points": 19
+    },
+    {
+      "rank": 11,
       "team": "FC Black Stars",
       "isZug94": false,
       "played": 15,
@@ -83,20 +91,12 @@
       "points": 19
     },
     {
-      "rank": 11,
+      "rank": 12,
       "team": "FC Muri-Gümligen",
       "isZug94": false,
       "played": 15,
       "goalDifference": -6,
       "points": 19
-    },
-    {
-      "rank": 12,
-      "team": "FC Thun Berner Oberland U-21",
-      "isZug94": false,
-      "played": 14,
-      "goalDifference": -2,
-      "points": 16
     },
     {
       "rank": 13,
@@ -118,8 +118,8 @@
       "rank": 15,
       "team": "Grasshopper Club Zürich U-21",
       "isZug94": false,
-      "played": 14,
-      "goalDifference": -8,
+      "played": 15,
+      "goalDifference": -10,
       "points": 15
     },
     {
